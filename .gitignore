@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Never commit WarpAstron files (the launcher downloads them)
+*.zip
+*.exe
+assets/
